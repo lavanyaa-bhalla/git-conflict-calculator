@@ -8,7 +8,7 @@ def multiply(a, b):
     return a * b
 
 def divide(a, b):
-        return a / b if b != 0 else "Error: Cannot divide by zero"
+    return "Error: Cannot divide by zero" if b == 0 else round(a / b, 2)
 
 def main():
     print("Simple Calculator")
