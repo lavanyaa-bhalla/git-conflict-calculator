@@ -15,4 +15,5 @@ A simple command-line calculator built to demonstrate Git branching, merging and
 \- Multiplication
 
 \- Division
+- Division by zero handling
 
